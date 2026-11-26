@@ -1,0 +1,21 @@
+.form {
+    background-color: #2d6a74;
+    border: solid 2px black;
+    border-radius: 10px;
+    padding: 30px;
+    font-size: 20px;
+    background-image: url("../zootopie-2-premiere-bande-annonce-pour-la-suite-du-mega-carton-disney.png");
+    background-position: center center;
+    background-size: 600px;
+    background-repeat: no-repeat;
+}
+input{
+    border: solid 2px black;
+    padding: 5px;
+}
+.button1,.button2{
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: #824612;
+}
